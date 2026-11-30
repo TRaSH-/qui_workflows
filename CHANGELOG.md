@@ -4,9 +4,11 @@ All notable changes to this automations repository are documented here. This fil
 
 ## 2026-11-30
 
-Changed the interval from 1 hour to 6 hours
+The rule deletes a torrent only after it has been unregistered for 3 days on the first match.
 
 ### Updated
+- `delete-unregistered-torrents` (movies) — Delete: unregistered torrents — *The rule deletes a torrent only after it has been unregistered for 3 days on the first match.*
+- `delete-unregistered-torrents` (series) — Delete: unregistered torrents — *The rule deletes a torrent only after it has been unregistered for 3 days on the first match.*
 - `delete-stalled-downloads` (movies) — Delete: stalled downloads — *Changed the interval from 1 hour to 6 hours*
 - `delete-problem-cross-seeds` (movies) — Delete: problem cross-seeds — *Changed the interval from 1 hour to 6 hours*
 - `delete-stalled-downloads` (series) — Delete: stalled downloads — *Changed the interval from 1 hour to 6 hours*

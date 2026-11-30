@@ -22,11 +22,6 @@
             "value": "tracker_down"
           },
           {
-            "field": "LAST_ACTIVITY",
-            "operator": "GREATER_THAN_OR_EQUAL",
-            "value": "259200"
-          },
-          {
             "operator": "OR",
             "conditions": [
               {
@@ -52,8 +47,10 @@
             ]
           }
         ]
-      }
+      },
+      "unregisteredWaitSeconds": 259200
     }
   },
+  "intervalSeconds": 86400,
   "sortOrder": 11
 }
