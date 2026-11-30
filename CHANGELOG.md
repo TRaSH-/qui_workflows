@@ -4,9 +4,13 @@ All notable changes to this automations repository are documented here. This fil
 
 ## 2026-11-30
 
-Changed the interval from 1 hour to 24 hours
+Changed the interval from 1 hour to 6 hours
 
 ### Updated
+- `delete-stalled-downloads` (movies) — Delete: stalled downloads — *Changed the interval from 1 hour to 6 hours*
+- `delete-problem-cross-seeds` (movies) — Delete: problem cross-seeds — *Changed the interval from 1 hour to 6 hours*
+- `delete-stalled-downloads` (series) — Delete: stalled downloads — *Changed the interval from 1 hour to 6 hours*
+- `delete-problem-cross-seeds` (series) — Delete: problem cross-seeds — *Changed the interval from 1 hour to 6 hours*
 - `delete-single-episodes-if-you-have-the-season-pack` (series) — Delete: Single Episodes if you have the Season Pack — *Changed the interval from 1 hour to 24 hours*
 
 ## 2026-11-22
