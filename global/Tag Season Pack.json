@@ -1,0 +1,46 @@
+{
+  "_slug": "tag-season-pack",
+  "name": "Tag: Season Pack",
+  "trackerPattern": "*",
+  "trackerDomains": null,
+  "conditions": {
+    "schemaVersion": "1",
+    "tag": {
+      "enabled": true,
+      "tags": [
+        "Season"
+      ],
+      "mode": "add",
+      "condition": {
+        "operator": "AND",
+        "conditions": [
+          {
+            "field": "SEASON_PACK_STATUS",
+            "operator": "EQUAL",
+            "value": "pack"
+          }
+        ]
+      }
+    },
+    "tags": [
+      {
+        "enabled": true,
+        "tags": [
+          "Season"
+        ],
+        "mode": "add",
+        "condition": {
+          "operator": "AND",
+          "conditions": [
+            {
+              "field": "SEASON_PACK_STATUS",
+              "operator": "EQUAL",
+              "value": "pack"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sortOrder": 26
+}

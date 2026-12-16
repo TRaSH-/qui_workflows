@@ -1,0 +1,35 @@
+{
+  "_slug": "delete-single-episodes-if-season-pack-exists",
+  "name": "Delete: Single Episodes if Season Pack Exists",
+  "trackerPattern": "*",
+  "trackerDomains": null,
+  "conditions": {
+    "schemaVersion": "1",
+    "delete": {
+      "enabled": true,
+      "mode": "deleteWithFilesPreserveCrossSeeds",
+      "condition": {
+        "operator": "AND",
+        "conditions": [
+          {
+            "field": "SEASON_PACK_STATUS",
+            "operator": "EQUAL",
+            "value": "packed"
+          },
+          {
+            "field": "TAGS",
+            "operator": "EQUAL",
+            "value": "~SeasonPackExists"
+          },
+          {
+            "field": "SEEDING_TIME",
+            "operator": "GREATER_THAN_OR_EQUAL",
+            "value": "1814400"
+          }
+        ]
+      }
+    }
+  },
+  "intervalSeconds": 86400,
+  "sortOrder": 28
+}

@@ -1,0 +1,3 @@
+The rules in this folder are Global rules: in Qui they belong to no
+instance and run on all of them. qui-sync reads this file to add them as
+Global rules. Keep it here.

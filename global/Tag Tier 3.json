@@ -1,0 +1,34 @@
+{
+  "_slug": "tag-tier3",
+  "name": "Tag: Tier 3",
+  "trackerPattern": "tracker_1",
+  "trackerDomains": null,
+  "conditions": {
+    "schemaVersion": "1",
+    "tag": {
+      "enabled": true,
+      "tags": [
+        "Tier3"
+      ],
+      "mode": "full"
+    },
+    "tags": [
+      {
+        "enabled": true,
+        "tags": [
+          "Tier3"
+        ],
+        "mode": "full"
+      },
+      {
+        "enabled": true,
+        "tags": [
+          "Tier1",
+          "Tier2"
+        ],
+        "mode": "remove"
+      }
+    ]
+  },
+  "sortOrder": 3
+}
