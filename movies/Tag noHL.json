@@ -22,7 +22,7 @@
           {
             "field": "COMPLETION_ON",
             "operator": "GREATER_THAN_OR_EQUAL",
-            "value": "43200"
+            "value": "1800"
           }
         ]
       }
@@ -45,7 +45,7 @@
             {
               "field": "COMPLETION_ON",
               "operator": "GREATER_THAN_OR_EQUAL",
-              "value": "43200"
+              "value": "1800"
             }
           ]
         }

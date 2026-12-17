@@ -1,0 +1,67 @@
+{
+  "_slug": "tag-stalled-downloads",
+  "name": "Tag: stalled downloads",
+  "trackerPattern": "*",
+  "trackerDomains": null,
+  "conditions": {
+    "schemaVersion": "1",
+    "tag": {
+      "enabled": true,
+      "tags": [
+        "~stalled_downloads"
+      ],
+      "mode": "full",
+      "condition": {
+        "operator": "AND",
+        "conditions": [
+          {
+            "field": "STATE",
+            "operator": "EQUAL",
+            "value": "stalled_downloading"
+          },
+          {
+            "field": "ADDED_ON",
+            "operator": "GREATER_THAN_OR_EQUAL",
+            "value": "14400"
+          },
+          {
+            "field": "PROGRESS",
+            "operator": "LESS_THAN",
+            "value": "0.095"
+          }
+        ]
+      }
+    },
+    "tags": [
+      {
+        "enabled": true,
+        "tags": [
+          "~stalled_downloads"
+        ],
+        "mode": "full",
+        "condition": {
+          "operator": "AND",
+          "conditions": [
+            {
+              "field": "STATE",
+              "operator": "EQUAL",
+              "value": "stalled_downloading"
+            },
+            {
+              "field": "ADDED_ON",
+              "operator": "GREATER_THAN_OR_EQUAL",
+              "value": "14400"
+            },
+            {
+              "field": "PROGRESS",
+              "operator": "LESS_THAN",
+              "value": "0.095"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "intervalSeconds": 3600,
+  "sortOrder": 11
+}
